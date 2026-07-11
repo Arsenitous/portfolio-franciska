@@ -1,0 +1,92 @@
+Buatlah sebuah proyek React baru menggunakan Vite dan Tailwind CSS. 
+Instal library 'framer-motion' untuk keperluan animasi dan 'lucide-react' untuk kebutuhan ikon.
+
+Atur tema warna global di Tailwind dengan ketentuan berikut:
+- Background utama: Hitam pekat / Gelap Premium (#0A0A0A)
+- Warna Aksen Utama: Emas / Kuning Elegan (#FACC15 atau #EAB308)
+- Warna Teks: Putih (#FFFFFF) dan Abu-abu terang (#9CA3AF) untuk sub-teks.
+- Font: Gunakan font Sans-serif yang bersih dan elegan (seperti Inter atau Plus Jakarta Sans).
+
+Buatlah komponen 'Hero.jsx' dengan layout 2 kolom (Split Screen) untuk Desktop, dan stacked untuk Mobile:
+
+Kolom Kiri (Teks):
+- Teks utama: "Hello, I'm Franciska Angelica" (Gunakan font besar, warna putih, dengan aksen emas pada nama).
+- Sub-headline: "Graphic Design | Virtual Assistant | Founder DynoBoo"
+- Deskripsi: "I help brands and ideas come to life through clean, effective, and visually engaging design."
+- Tombol: Dua CTA Button. Button 1: "Let's Work Together" (Warna Emas background, teks hitam). Button 2: "View My Works" (Outline emas, teks putih).
+
+Kolom Kanan (Visual & Gambar):
+- Tampilkan foto profil utama di tengah dengan background lingkaran emas.
+- Di sekeliling foto profil, pisahkan aset gambar poster/flyer menjadi elemen individu (minimal 4 gambar portofolio kecil).
+- Efek Animasi (Framer Motion): 
+  1. Berikan efek 'Floating Animation' (naik turun secara perlahan dengan sumbu Y antara -10px sampai 10px) menggunakan delay dan durasi yang berbeda di setiap gambar portofolio kecil agar ritmenya organik.
+  2. Implementasikan efek 'Mouse Parallax' ringan, di mana posisi gambar poster sedikit bergeser (offset 5-10px) mengikuti pergerakan kursor mouse user.
+
+  Buatlah komponen 'About.jsx' yang memuat profil personal dan layanan.
+
+Bagian Kiri (Card Profil):
+- Foto profil kecil di dalam bingkai melengkung.
+- Nama: Franciska Angelica.
+- Ikon Sosial Media interaktif: LinkedIn, GitHub, TikTok, Instagram (Berikan efek hover scale-110 dan warna emas).
+- Detail Kontak: Phone (+6282148764308), Email (franciskangelica@gmail.com), Location (Pontianak, Indonesia).
+- Tombol: "Download Resume" dengan desain clean.
+
+Bagian Kanan (Deskripsi & Layanan):
+- Teks deskripsi diri tentang mahasiswa Digital Business yang berfokus pada Creative Design & Entrepreneurship.
+- Grid "What I do!" berisi 6 kartu layanan:
+  1. Graphic Design (Background Emas)
+  2. Social Media Design (Border saja / Transparan)
+  3. Website Design (Background Emas)
+  4. Digital Marketing (Border saja / Transparan)
+  5. Handmade Business (Background Emas)
+  6. Entrepreneurship (Border saja / Transparan)
+- Efek Animasi: Saat di-hover, setiap kartu harus naik sedikit ke atas (translate-y) dan bayangannya menebal halus.
+
+Buatlah komponen 'Branding.jsx' untuk menampilkan peta visual 3D dari brand "DynoBoo".
+
+Ketentuan:
+- Tampilkan gambar utama peta 3D DynoBoo secara penuh di tengah layar.
+- Buat sistem 'Interactive Hotspots' atau 'Image Map Overlay' di atas gambar tersebut menggunakan koordinat absolut Tailwind (absolute positioning).
+- Titik Hotspot diletakkan di area penting seperti: "Who I Serve", "Gedung DynoBoo", "My Values", dan "How I Work".
+- Efek Interaktif: 
+  1. Ketika kursor mouse diarahkan (hover) ke area tersebut, area/pin tersebut akan membesar halus (scale-105).
+  2. Munculkan 'Framer Motion Tooltip Pop-up' yang melayang secara *smooth* di atas hotspot tersebut, berisi teks penjelasan detail dari masing-masing kategori dengan teks berbahasa Inggris yang rapi.
+
+  Buatlah komponen 'SWOT.jsx' dengan layout grid 2x2 yang elegan untuk menampilkan analisis diri (Strengths, Weaknesses/Areas for Growth, Opportunities, Threats/Industry Challenges).
+
+Konten Teks (Pastikan Copywriting Bebas Typo):
+- Judul Utama: "MY SWOT ANALYSIS"
+- Sub-judul: "A reflection of my current position to grow, improve, and create a meaningful impact through creativity and dedication."
+- Kotak S (Strengths): Isi dengan poin Perfectionist Mindset, Friendly & Adaptable, Hardworking & Responsible, Strong Administrative Skills, Entrepreneurial Mindset.
+- Kotak W (Areas for Growth): Isi dengan poin Time Management, Motion Design & 3D Skills, Advanced Illustration Skills, Building Self-Confidence, Expanding Professional Networks.
+- Kotak O (Opportunity): Isi dengan poin Remote Creative Work, AI-Powered Productivity, Personal Branding Development, Handmade Entrepreneurship, Multi-Disciplinary Career Path.
+- Kotak T (Industry Challenges): Isi dengan poin Building Self-Confidence, Competitive Creative Industry, Rapid Technology Changes, Increasing Client Expectations, Work-Life Balance.
+- Di bagian bawah, tambahkan row penutup: "Feature Career Goals: Virtual Assistant | Graphic Designer | Accounting | Entrepreneur".
+
+Efek Animasi (Scroll Triggered):
+- Gunakan properti 'whileInView' dari Framer Motion dengan efek 'Staggered Fade-in'. 
+- Ketika user melakukan scroll dan sampai di section ini, Kotak S, W, O, dan T akan muncul bergantian satu per satu dari kiri ke kanan dengan transisi opacity dan pergeseran posisi Y yang mulus.
+
+Buatlah komponen 'Portfolio.jsx' yang berfungsi sebagai galeri karya dengan sistem filter dinamis.
+
+Ketentuan Teks & Navigasi:
+- Judul: "Portfolio Showcase" (Pastikan teks tertulis dengan benar, bukan Portofolio).
+- Deskripsi: "A Collection of my selected works. Each project is crafted with purpose, creativity, and attention to detail." (Pastikan kata 'attention' dieja dengan benar).
+- Menu Filter (Tab Buttons): "All Project", "Design Event", "Virtual Assistant", "Social Media Design", "WorkShop".
+
+Sistem Grid & Animasi:
+- Tampilkan grid kartu portofolio (minimal 6 item awal). Setiap kartu berisi gambar proyek, judul proyek, dan kategori.
+- Efek Animasi Filter: Gunakan komponen '<motion.div layout>' dari Framer Motion pada pembungkus kartu portofolio.
+- Ketika tombol kategori filter diklik, kartu-kartu yang tidak sesuai akan menghilang secara fade-out, dan kartu yang aktif akan bergeser serta mengisi posisi kosong secara otomatis dengan transisi perpindahan layout yang sangat halus (*smooth layout transition*), bukan langsung berkedip hilang.
+
+Buatlah komponen 'Contact.jsx' sebagai penutup halaman yang sangat persuasif.
+
+Layout:
+- Sisi Kiri: Form input interaktif (Your Name, Your Email, Your Message). 
+- Tombol Form: "Send Message" dengan ikon panah. Berikan efek animasi hover berupa 'Glow Effect' warna emas tipis di sekeliling tombol secara halus.
+- Sisi Kanan: Kontak detail resmi (Email: franciskaaangelica@gmail.com, WhatsApp: +62 812 3456 7890, Location: Pontianak, Indonesia) serta deretan tautan media sosial profesional (Instagram, LinkedIn, Behance, WhatsApp).
+- Bagian Bawah Form: Tambahkan section kecil banner "Want to know more about my experience?" dengan tombol "Download CV".
+
+Efek Animasi:
+- Berikan efek hover yang responsif pada semua form input (border berubah warna menjadi emas saat fokus/diklik).
+

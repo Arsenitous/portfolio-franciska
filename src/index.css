@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0A0A0A;
+  --color-accent: #FACC15;
+  --color-accent-hover: #EAB308;
+  --color-text-main: #FFFFFF;
+  --color-text-sub: #9CA3AF;
+  
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-primary text-text-main font-sans antialiased overflow-x-hidden selection:bg-accent selection:text-primary;
+  }
+}
+
+/* Custom Utilities for Hide Scrollbar if needed */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
