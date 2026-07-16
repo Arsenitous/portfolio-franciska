@@ -1,0 +1,64 @@
+Kuesioner Singkat: Konsep Website Portofolio (Klien)
+=====================================================
+Halo! Untuk memastikan website portofolio yang akan dibuat benar-benar mewakili karakter dan kebutuhan Anda, mohon bantuannya untuk menjawab beberapa pertanyaan berikut:
+
+1. TUJUAN & AUDIENS
+a. Apa tujuan utama dari pembuatan website portofolio ini?
+
+Sebagai media personal branding, menampilkan portofolio desain grafis dan event, serta mendapatkan klien freelance maupun peluang kerja profesional.
+
+b. Siapa target audiens yang paling diharapkan untuk melihat website ini?
+HRD perusahaan, UMKM, organisasi, event organizer, serta individu atau bisnis yang membutuhkan jasa desain grafis dan branding.
+
+2. IDENTITAS & BRANDING
+a. Bagaimana Anda mendeskripsikan diri/brand Anda dalam 3–5 kata?
+Profesional, Elegan, Kreatif, Modern, Detail-Oriented.
+
+b. Apakah Anda sudah memiliki warna favorit atau warna identitas brand?
+Hitam,kuning/emas. Atau bs aja biru soft putih 
+
+c. Font/huruf seperti apa yang Anda sukai?
+Bersih, modern, elegan, mudah dibaca dengan sedikit sentuhan premium.
+
+d. Apakah Anda sudah memiliki Logo?
+Tidak
+
+3. REFERENSI DESAIN (VIBE & AESTHETIC)
+   a. Tolong sebutkan 2-3 link website (bisa web siapa saja) yang desainnya Anda sukai!
+B. Bagian apa yang paling disukai?
+Tampilan yang minimalis tetapi elegan, animasi yang halus, tata letak rapi, penggunaan whitespace yang baik, serta visual yang premium.
+
+c. Gaya desain yang tidak disukai?
+Desain yang terlalu ramai, warna mencolok berlebihan, terlalu banyak teks dalam satu halaman, dan animasi yang berlebihan sehingga mengganggu.
+
+4. KEBUTUHAN KONTEN & FITUR
+   a. Bagian/Menu apa saja yang WAJIB ada di website Anda?
+☑️ Beranda (Hero Section)
+☑️ Tentang Saya (About)
+☑️ Layanan / Keahlian
+☑️ Galeri Portofolio
+☑️ Pengalaman Kerja & Pendidikan
+☑️ Testimoni Klien
+☑️ Form Kontak
+☑️ Resume/CV yang dapat diunduh
+b. Bagaimana karya ingin ditampilkan?
+Menggunakan tampilan grid modern yang dapat difilter berdasarkan kategori, dan ketika diklik akan menampilkan detail proyek. Dan dia bisa otomatis berpindah slide ketika sedang membuka bagian karya 
+
+c. Fitur animasi atau efek khusus?
+Animasi scroll yang halus, efek hover pada setiap karya, dark mode, dan transisi yang elegan. Dan juga untuk foto ad animasi sendiri
+
+5. KESIAPAN ASET (FOTO & TEKS)
+  a. Apakah sudah menyiapkan teks?
+Sebagian sudah tersedia, namun masih membutuhkan bantuan untuk menyusun copywriting agar lebih profesional.
+
+b. Apakah sudah memiliki foto profesional?
+Ya, sudah
+
+c. Apakah aset portofolio sudah siap?
+Sebagian besar sudah terkumpul dan akan dilengkapi sesuai kebutuhan website
+
+6. DOMAIN & HOSTING
+Vercel
+
+-----------------------------------------------------
+Terima kasih banyak atas waktunya! Jawaban Anda akan sangat membantu saya dalam merancang website portofolio yang paling pas dan memukau untuk Anda.

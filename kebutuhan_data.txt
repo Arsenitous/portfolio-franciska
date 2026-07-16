@@ -1,0 +1,29 @@
+Daftar Kebutuhan Data & Aset untuk Portofolio Franciska Angelica
+================================================================
+
+Agar website portofolio ini bisa rilis (production-ready) dan tampil maksimal ("gacor"), berikut adalah beberapa data dan keputusan yang masih diperlukan:
+
+1. Aset Visual Asli (High-Resolution)
+   - Foto Profil Utama: Foto yang profesional namun kreatif (tanpa background atau background gelap/emas).
+   - Gambar Map 3D DynoBoo: Gambar asli peta interaktif dari Figma Anda.
+   - Thumbnail Portofolio (Minimal 6): Gambar atau mockup karya asli Anda (Desain Grafis, Social Media, dll).
+   - Logo: Apakah ada logo spesifik untuk Franciska atau DynoBoo yang ingin dipasang di bagian navigasi (navbar)?
+
+2. Tautan (Links) & Dokumen
+   - File CV / Resume: File PDF asli untuk dihubungkan ke tombol "Download Resume" dan "Download CV".
+   - Link Sosial Media: URL asli untuk LinkedIn, Instagram, TikTok, dan GitHub/Behance Anda.
+   - Link Proyek Portofolio: Jika karya di galeri ingin bisa diklik untuk melihat detailnya, apakah ada link ke Behance/Google Drive, atau perlukah kita buat halaman detail (case study) terpisah?
+
+3. Fungsionalitas Form Kontak
+   - Saat ini form kontak hanya berupa tampilan (UI). Agar pesan benar-benar masuk ke email Anda (franciskaaangelica@gmail.com), kita perlu menggunakan layanan pihak ketiga yang gratis. 
+   - Apakah Anda ingin menggunakan Formspree, EmailJS, atau layanan lainnya?
+
+4. Copywriting Tambahan (Opsional tapi disarankan)
+   - Judul & Sub-judul Portofolio: Deskripsi singkat (1-2 kalimat) untuk setiap karya portofolio agar lebih meyakinkan.
+   - SEO & Meta Tags: Deskripsi singkat tentang diri Anda untuk keperluan pencarian Google (misal saat link website disebar di WhatsApp, gambar dan teks apa yang ingin muncul?).
+
+5. Hosting & Domain (Untuk Rilis)
+   - Rencananya website ini akan di-hosting di mana? (Saran: Vercel, Netlify, atau GitHub Pages sangat cocok dan gratis).
+   - Apakah Anda berencana menggunakan custom domain (misal: franciskaangelica.com)?
+
+Silakan isi atau siapkan data-data di atas secara bertahap. Jika ada aset yang sudah siap, beri tahu saya agar kita bisa langsung mengganti file placeholder sementara!
