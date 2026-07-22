@@ -2,14 +2,40 @@
 
 import { motion, useMotionValue, useTransform } from 'framer-motion';
 import Link from 'next/link';
-import { ArrowRight, Download, Sparkles } from 'lucide-react';
+import { ArrowRight, Download, Sparkles, Palette, Headset, Rocket } from 'lucide-react';
 import { contactInfo } from '@/data/contactData';
+import { tools } from '@/data/skillsData';
 
-// Floating preview thumbnails from real projects
-const floatingImages = [
-  { src: '/projects/festival-vocal.png', className: 'absolute -top-8 -left-8 w-24 h-24 lg:w-32 lg:h-32', delay: 0 },
-  { src: '/projects/dynoboo.png', className: 'absolute top-1/2 -right-12 w-20 h-20 lg:w-28 lg:h-28', delay: 1 },
-  { src: '/projects/workshop-flowerpot-1.png', className: 'absolute -bottom-8 left-8 w-28 h-28 lg:w-36 lg:h-36', delay: 0.5 },
+const faviconUrl = (domain) => `https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://${domain}&size=256`;
+
+const toolIconMap = {
+  'Adobe Photoshop': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg',
+  'Adobe Illustrator': 'https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg',
+  'CorelDRAW': faviconUrl('coreldraw.com'),
+  'Canva': faviconUrl('canva.com'),
+  'Blender': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg',
+  'Adobe Premiere Pro': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/premierepro/premierepro-original.svg',
+  'Adobe After Effects': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aftereffects/aftereffects-original.svg',
+  'CapCut': faviconUrl('capcut.com'),
+  'Google Sheets': 'https://cdn.simpleicons.org/googlesheets/34A853',
+  'Google Docs': 'https://cdn.simpleicons.org/googledocs/4285F4',
+  'Google Calendar': 'https://cdn.simpleicons.org/googlecalendar/4285F4',
+  'Microsoft Office': faviconUrl('office.com'),
+  'Notion': 'https://cdn.simpleicons.org/notion/FFFFFF',
+  'Trello': 'https://cdn.simpleicons.org/trello/0052CC',
+  'ClickUp': faviconUrl('clickup.com'),
+  'SPSS': '/icons/spss.svg',
+  'SmartPLS': faviconUrl('smartpls.com'),
+  'Accurate': '/icons/accurate.svg',
+  'Gemini AI': faviconUrl('gemini.google.com'),
+  'ChatGPT': faviconUrl('chatgpt.com'),
+};
+
+// Floating role badges
+const floatingBadges = [
+  { icon: Palette, label: 'Graphic Designer', className: 'absolute -top-6 -left-4 lg:-left-10', delay: 0 },
+  { icon: Headset, label: 'Virtual Assistant', className: 'absolute top-[45%] -right-6 lg:-right-14', delay: 1 },
+  { icon: Rocket, label: 'Technopreneur', className: 'absolute -bottom-2 left-2 lg:-left-6', delay: 0.5 },
 ];
 
 const highlights = [
@@ -34,7 +60,7 @@ export default function HomePage() {
     <div>
       {/* ─── HERO SECTION ─── */}
       <section
-        className="min-h-screen flex items-center justify-center pt-24 pb-16 px-6 lg:px-16 overflow-hidden relative"
+        className="min-h-screen flex items-center justify-center pt-24 pb-8 px-6 lg:px-16 overflow-hidden relative"
         onMouseMove={handleMouseMove}
       >
         {/* Ambient glow bg */}
@@ -43,15 +69,16 @@ export default function HomePage() {
           <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-accent/5 rounded-full blur-[80px]" />
         </div>
 
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:items-stretch items-center relative z-10">
           {/* Left – Text */}
           <motion.div
             initial={{ opacity: 0, x: -60 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-col space-y-6 text-center lg:text-left"
+            className="flex flex-col text-center lg:text-left h-full"
           >
-            {/* Badge */}
+            <div className="flex-1 flex flex-col justify-center space-y-6">
+              {/* Badge */}
             <motion.div
               initial={{ opacity: 0, y: -10 }}
               animate={{ opacity: 1, y: 0 }}
@@ -62,7 +89,7 @@ export default function HomePage() {
               Available for Freelance Work
             </motion.div>
 
-            <h1 className="text-5xl lg:text-7xl font-bold leading-[1.1] tracking-tight">
+            <h1 className="text-4xl lg:text-6xl font-bold leading-[1.1] tracking-tight">
               Hello, I&apos;m{' '}
               <span className="relative">
                 <span className="text-accent">Franciska</span>
@@ -74,7 +101,7 @@ export default function HomePage() {
             <p className="text-lg lg:text-xl text-text-sub font-medium">
               Graphic Designer · Virtual Assistant · Founder{' '}
               <a
-                href="https://www.instagram.com/dynoboo/?hl=en"
+                href="https://www.instagram.com/dyno.boo/?hl=en"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-accent hover:underline"
@@ -87,8 +114,9 @@ export default function HomePage() {
               I help brands and ideas come to life through clean, effective, and visually engaging design.
               Passionate about blending aesthetics with purpose.
             </p>
+            </div>
 
-            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-8 lg:pt-0 mt-auto items-end">
               <Link
                 href="/contact"
                 className="group px-8 py-3.5 bg-accent text-primary font-bold rounded-full hover:bg-accent-hover transition-all duration-300 flex items-center justify-center gap-2 hover:shadow-[0_0_30px_rgba(250,204,21,0.4)]"
@@ -103,92 +131,86 @@ export default function HomePage() {
                 View My Works
               </Link>
             </div>
-
-            {/* Download CV */}
-            <div className="flex justify-center lg:justify-start">
-              <a
-                href={contactInfo.cvPath}
-                download
-                className="flex items-center gap-2 text-text-sub hover:text-accent transition-colors duration-300 text-sm"
-              >
-                <Download size={15} />
-                Download CV
-              </a>
-            </div>
           </motion.div>
 
-          {/* Right – Profile Visual */}
-          <div className="relative h-[420px] lg:h-[600px] flex items-center justify-center">
-            <motion.div
-              style={{ x: parallaxX, y: parallaxY }}
-              className="relative w-64 h-64 lg:w-96 lg:h-96 z-10"
-            >
-              {/* Glow ring */}
-              <div className="absolute inset-0 bg-accent rounded-full opacity-15 blur-3xl" />
-              <div className="absolute inset-3 rounded-full border border-accent/30" />
-              <div className="absolute inset-6 rounded-full border border-accent/15" />
-
-              {/* Profile image */}
+          {/* Right – Profile Visual & Stats */}
+          <div className="flex flex-col h-full lg:mt-0 mt-10">
+            <div className="flex-1 relative w-full flex items-center justify-center min-h-[420px] pb-12">
               <motion.div
-                initial={{ opacity: 0, scale: 0.8 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.8, delay: 0.3 }}
-                className="absolute inset-0 rounded-full overflow-hidden border-4 border-accent shadow-[0_0_60px_rgba(250,204,21,0.2)]"
+                style={{ x: parallaxX, y: parallaxY }}
+                className="relative w-64 h-64 lg:w-[340px] lg:h-[340px] z-10"
               >
-                <img
-                  src="/profile-about.png"
-                  alt="Franciska Angelica"
-                  className="w-full h-full object-cover"
-                  style={{ objectPosition: 'center 30%' }}
-                />
-              </motion.div>
+                {/* Glow ring */}
+                <div className="absolute inset-0 bg-accent rounded-full opacity-15 blur-3xl" />
+                <div className="absolute inset-3 rounded-full border border-accent/30" />
+                <div className="absolute inset-6 rounded-full border border-accent/15" />
 
-              {/* Floating thumbnails */}
-              {floatingImages.map((img, i) => (
+                {/* Profile image */}
                 <motion.div
-                  key={i}
-                  initial={{ opacity: 0, scale: 0 }}
-                  animate={{ opacity: 1, scale: 1, y: [0, i % 2 === 0 ? -12 : 12, 0] }}
-                  transition={{
-                    opacity: { delay: 0.6 + i * 0.15, duration: 0.4 },
-                    scale: { delay: 0.6 + i * 0.15, duration: 0.4 },
-                    y: { repeat: Infinity, duration: 3.5 + i * 0.7, ease: 'easeInOut', delay: img.delay },
-                  }}
-                  className={`${img.className} rounded-xl overflow-hidden border-2 border-white/20 shadow-2xl`}
+                  initial={{ opacity: 0, scale: 0.8 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.8, delay: 0.3 }}
+                  className="absolute inset-0 rounded-full overflow-hidden border-4 border-accent shadow-[0_0_60px_rgba(250,204,21,0.2)]"
                 >
-                  <img src={img.src} alt="" className="w-full h-full object-cover" />
+                  <img
+                    src="/profile-about.png"
+                    alt="Franciska Angelica"
+                    className="w-full h-full object-cover"
+                    style={{ objectPosition: 'center 30%' }}
+                  />
                 </motion.div>
+
+                {/* Floating role badges */}
+                {floatingBadges.map((badge, i) => {
+                  const Icon = badge.icon;
+                  return (
+                    <motion.div
+                      key={i}
+                      initial={{ opacity: 0, scale: 0 }}
+                      animate={{ opacity: 1, scale: 1, y: [0, i % 2 === 0 ? -8 : 8, 0] }}
+                      transition={{
+                        opacity: { delay: 0.6 + i * 0.15, duration: 0.4 },
+                        scale: { delay: 0.6 + i * 0.15, duration: 0.4 },
+                        y: { repeat: Infinity, duration: 3.5 + i * 0.7, ease: 'easeInOut', delay: badge.delay },
+                      }}
+                      className={`${badge.className} flex items-center gap-2.5 px-3 py-2 lg:px-4 lg:py-2.5 rounded-2xl bg-[#1a1a1a]/80 border border-white/10 shadow-[0_8px_30px_rgb(0,0,0,0.5)] backdrop-blur-md z-20 hover:border-accent/30 transition-colors`}
+                    >
+                      <div className="w-7 h-7 lg:w-8 lg:h-8 rounded-full bg-accent/20 text-accent flex items-center justify-center shrink-0 border border-accent/20">
+                        <Icon size={14} className="lg:w-[16px] lg:h-[16px]" />
+                      </div>
+                      <span className="font-semibold text-text-main text-[11px] lg:text-xs whitespace-nowrap">{badge.label}</span>
+                    </motion.div>
+                  );
+                })}
+              </motion.div>
+            </div>
+
+            {/* Moved Stats Bar */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.8 }}
+              className="grid grid-cols-3 gap-2 py-4 px-6 bg-white/5 border border-white/10 rounded-2xl backdrop-blur-sm w-full max-w-md shadow-2xl mx-auto mt-auto"
+            >
+              {highlights.map((item, i) => (
+                <div key={i} className="text-center">
+                  <div className="text-2xl lg:text-3xl font-bold text-accent leading-none mb-1">{item.number}</div>
+                  <div className="text-text-sub text-[11px] lg:text-xs">{item.label}</div>
+                </div>
               ))}
             </motion.div>
           </div>
         </div>
       </section>
 
-      {/* ─── STATS BAR ─── */}
-      <motion.section
-        initial={{ opacity: 0, y: 30 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        className="px-6 lg:px-16 py-12"
-      >
-        <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-3 gap-4 py-8 px-8 bg-white/5 border border-white/10 rounded-3xl backdrop-blur-sm">
-            {highlights.map((item, i) => (
-              <div key={i} className="text-center">
-                <div className="text-3xl lg:text-4xl font-bold text-accent">{item.number}</div>
-                <div className="text-text-sub text-sm mt-1">{item.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </motion.section>
+
 
       {/* ─── QUICK ABOUT TEASER ─── */}
       <motion.section
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
-        className="px-6 lg:px-16 py-16"
+        className="px-6 lg:px-16 pt-8 pb-16"
       >
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
@@ -230,6 +252,54 @@ export default function HomePage() {
               </motion.div>
             ))}
           </div>
+        </div>
+      </motion.section>
+
+      {/* ─── SKILLS & TOOLS TEASER ─── */}
+      <motion.section
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        className="px-6 lg:px-16 py-20 bg-white/[0.02]"
+      >
+        <div className="max-w-7xl mx-auto text-center">
+          <span className="text-accent text-sm font-semibold uppercase tracking-widest">Expertise</span>
+          <h2 className="text-3xl lg:text-4xl font-bold mt-2 mb-6">Tools &amp; Technologies</h2>
+          <p className="text-text-sub max-w-xl mx-auto mb-10">
+            I work with industry-standard tools to deliver high-quality design and administrative work efficiently.
+          </p>
+          
+          <div className="flex flex-wrap justify-center gap-4 max-w-4xl mx-auto mb-10">
+            {tools.slice(0, 14).map((tool, i) => {
+              const iconUrl = toolIconMap[tool.name];
+              return (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, scale: 0.9 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.05 }}
+                whileHover={{ y: -3, scale: 1.05 }}
+                className="flex items-center gap-3 px-5 py-3 rounded-full bg-white/5 border border-white/10 hover:border-accent/40 hover:bg-accent/10 transition-all duration-300 cursor-default shadow-lg"
+              >
+                <div className="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center overflow-hidden p-1 border border-white/10 group-hover:border-accent/30 group-hover:bg-accent/10 transition-all duration-300">
+                  {iconUrl ? (
+                    <img src={iconUrl} alt={tool.name} className="w-full h-full object-contain drop-shadow-sm" />
+                  ) : (
+                    <span className="text-accent font-bold text-xs">{tool.abbr}</span>
+                  )}
+                </div>
+                <span className="font-medium text-sm text-text-main">{tool.name}</span>
+              </motion.div>
+            )})}
+          </div>
+
+          <Link
+            href="/skills"
+            className="inline-flex items-center gap-2 text-text-main hover:text-accent font-semibold transition-all duration-300 group"
+          >
+            Explore All My Skills <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
+          </Link>
         </div>
       </motion.section>
 

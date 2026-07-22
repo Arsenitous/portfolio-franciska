@@ -22,6 +22,12 @@ export const socialLinks = [
     color: "#E1306C",
   },
   {
+    id: "threads",
+    label: "Threads",
+    url: "https://www.threads.com/@angelica_linnn",
+    color: "#000000",
+  },
+  {
     id: "tiktok",
     label: "TikTok",
     url: "https://www.tiktok.com/@angelicaliu02",

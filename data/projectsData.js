@@ -29,7 +29,7 @@ export const projects = [
     images: ["/projects/dynoboo.png"],
     thumbnail: "/projects/dynoboo.png",
     tags: ["Branding", "Entrepreneurship", "Social Media"],
-    link: "https://www.instagram.com/dynoboo/?hl=en",
+    link: "https://www.instagram.com/dyno.boo/?hl=en",
   },
   {
     id: 3,

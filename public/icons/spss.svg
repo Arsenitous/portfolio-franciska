@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <radialGradient id="spssGrad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#80BCE8"/>
+      <stop offset="100%" stop-color="#286090"/>
+    </radialGradient>
+  </defs>
+  <circle cx="50" cy="50" r="48" fill="url(#spssGrad)" stroke="#19456B" stroke-width="1.5"/>
+  <text x="50" y="72" font-family="'Times New Roman', serif" font-size="65" fill="white" text-anchor="end">Σ</text>
+  <text x="56" y="45" font-family="'Times New Roman', serif" font-size="34" fill="white" text-anchor="start">α</text>
+  <rect x="56" y="65" width="22" height="2.5" fill="white" rx="1"/>
+  <circle cx="67" cy="56" r="3" fill="white"/>
+  <circle cx="67" cy="76" r="3" fill="white"/>
+</svg>
